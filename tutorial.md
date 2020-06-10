@@ -4,7 +4,7 @@ What syntax do I have to respect for writting answers ?
 
 You have to follow this rules if you want the bot to work : 
 
-When you want to write a ' write \' 
+When you want to write a ' write \\\' 
 
 When you want to mention author , member or server , 
 
