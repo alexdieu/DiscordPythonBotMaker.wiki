@@ -8,7 +8,7 @@ When you want to write a ```'``` write ```\' ```
 
 When you want to go to the line , just do ```\n```
 
-When you want to mention author , member or server , 
+When you want to mention author , member or server , or server name :
 
 -for server just add where you want it ```{SERVERNAME}```
 
