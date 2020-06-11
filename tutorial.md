@@ -14,6 +14,6 @@ When you want to mention author , member or server , or server name :
 
 -for the message author just add where you want it ```{AUTHOR}```
 
--for the member(only for events on member join and member leave ), just write ```{ID}```
+-for the member(only for events ), just write ```{ID}```
 
 the personnalised command with arguments come soon !
